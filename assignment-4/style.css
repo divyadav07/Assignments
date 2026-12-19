@@ -1,0 +1,849 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #26364a;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #16395f;
+    color: white;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+/* Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    background-color: #f4c542;
+    color: #16395f;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.logo h2 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.logo p {
+    font-size: 10px;
+    margin-top: 3px;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f4c542;
+}
+
+
+/* HOME PAGE - HERO SECTION */
+
+.hero {
+    height: 320px;
+
+    background-image:
+        linear-gradient(
+            rgba(10, 30, 55, 0.75),
+            rgba(10, 30, 55, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1562774053-701939374585?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Hero Button */
+
+.btn {
+    display: inline-block;
+    background-color: #f4c542;
+    color: #16395f;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: white;
+    color: #16395f;
+}
+
+
+/* HOME PAGE - COURSES SECTION*/
+
+.courses {
+    padding: 40px 7%;
+    text-align: center;
+}
+
+.courses h2,
+.admission h2 {
+    color: #16395f;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Course Container */
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Course Cards */
+
+.course-card {
+    background-color: white;
+    width: 30%;
+    min-width: 220px;
+    padding: 25px 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    border-bottom: 3px solid #f4c542;
+}
+
+.course-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.course-card h3 {
+    color: #16395f;
+    margin-bottom: 12px;
+}
+
+.course-card p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/*ADMISSION SECTION */
+
+.admission {
+    background-color: #eaf1f9;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.admission form {
+    background-color: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    text-align: left;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Admission Form Labels */
+
+.admission form label {
+    display: block;
+    margin-bottom: 7px;
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* Admission Inputs */
+
+.admission form input,
+.admission form select,
+.admission form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+/* Admission Button */
+
+.admission form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+    background-color: #16395f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.admission form button:hover {
+    background-color: #f4c542;
+    color: #16395f;
+}
+
+
+/*ABOUT US PAGE*/
+
+.about-section {
+    flex: 1;
+    width: 100%;
+    padding: 45px 7%;
+}
+
+/* About Heading */
+
+.about-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.about-heading h1 {
+    color: #16395f;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.about-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+/* About Cards Container */
+
+.about-container {
+    max-width: 1250px;
+    margin: auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+}
+
+/* About Cards */
+
+.about-card {
+    flex: 1;
+    min-height: 160px;
+    padding: 25px 22px;
+
+    background-color: white;
+    text-align: center;
+
+    border-radius: 8px;
+    border-bottom: 3px solid #f4c542;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about-card h2 {
+    color: #16395f;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/*  LOGIN AND REGISTRATION PAGES*/
+
+/* Main Container */
+
+.main-container {
+    flex: 1;
+    min-height: 70vh;
+
+    background-color: #f4f7fc;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px 15px;
+}
+
+/* Form Card */
+
+.form-card {
+    background-color: white;
+    width: 100%;
+    max-width: 450px;
+
+    padding: 30px 35px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Form Heading */
+
+.form-card h2 {
+    text-align: center;
+    color: #16395f;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Form Subtitle */
+
+.form-card .subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 22px;
+    font-size: 14px;
+}
+
+/* Form Labels */
+
+.form-label {
+    font-weight: bold;
+    font-size: 14px;
+    color: #26364a;
+    margin-bottom: 6px;
+}
+
+/* Form Inputs */
+
+.form-control {
+    padding: 10px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Login and Register Button */
+
+.btn-custom {
+    width: 100%;
+    padding: 12px;
+
+    background-color: #16395f;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    font-weight: bold;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+.btn-custom:hover {
+    background-color: #f4c542;
+    color: #16395f;
+}
+
+/* Bottom Text */
+
+.bottom-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+.bottom-text a {
+    color: #16395f;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.bottom-text a:hover {
+    color: #d5a900;
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   8. FOOTER
+========================================= */
+
+footer {
+    background-color: #16395f;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: auto;
+    flex-shrink: 0;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 7px 0;
+}
+
+footer hr {
+    margin: 18px 0;
+    border: 0;
+    border-top: 1px solid #45617e;
+}
+
+.copyright {
+    font-size: 12px;
+}
+
+/* About Footer */
+
+.about-footer {
+    background-color: #16395f;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: auto;
+}
+
+.about-footer h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.about-footer p {
+    font-size: 14px;
+    margin: 7px 0;
+}
+
+@media (max-width: 900px) {
+
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .about-container {
+        flex-wrap: wrap;
+    }
+
+    .about-card {
+        min-width: 250px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Header */
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    /* Hero */
+
+    .hero {
+        height: 280px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    /* Courses */
+
+    .course-card {
+        width: 100%;
+    }
+
+    /* About */
+
+    .about-section {
+        padding: 30px 5%;
+    }
+
+    .about-heading h1 {
+        font-size: 23px;
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-card {
+        width: 100%;
+    }
+
+    /* Login and Registration */
+
+    .form-card {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo h2 {
+        font-size: 18px;
+    }
+
+    .logo p {
+        font-size: 9px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 22px;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+}
+
+/* Header Logo */
+.logo-icon {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    background-color: #f4c542;
+    color: #16395f;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* About Section */
+.about-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 35px 7%;
+}
+
+/* About Heading */
+.about-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.about-heading h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* Cards */
+.about-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+}
+
+.about-card {
+    flex: 1;
+    min-width: 0;
+    min-height: 170px;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+/* Footer */
+.about-footer {
+    width: 100%;
+    margin-top: auto;
+    padding: 22px 15px;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .about-section {
+        padding: 35px 5%;
+    }
+
+    .about-container {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .about-card {
+        width: 100%;
+    }
+}
+
+
+/* ===== COURSES PAGE ALIGNMENT ===== */
+
+.courses {
+    flex: 1;
+    width: 100%;
+    padding: 40px 7%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.courses h2 {
+    color: #16395f;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.courses .subtitle {
+    margin-bottom: 30px;
+}
+
+.course-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+}
+
+.course-card {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    min-height: 210px;
+    padding: 30px 22px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    background-color: white;
+    border-radius: 8px;
+    border-bottom: 3px solid #f4c542;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.course-icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.course-card h3 {
+    color: #16395f;
+    margin-bottom: 15px;
+}
+
+.course-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .courses {
+        padding: 35px 5%;
+    }
+
+    .course-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .course-card {
+        width: 100%;
+        min-height: 180px;
+    }
+}
+
+header {
+    height: 80px;
+    min-height: 80px;
+    padding: 10px 7%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: nowrap;
+    box-sizing: border-box;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+}
+
+.logo h2 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.logo p {
+    font-size: 10px;
+    margin-top: 3px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Responsive Header */
+@media (max-width: 900px) {
+    header {
+        height: auto;
+        min-height: 80px;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 12px 5%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
