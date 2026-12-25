@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter Application</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="page">
+        <section class="counter-card" aria-labelledby="page-title">
+            <header class="card-header">
+                <span class="heading-icon" aria-hidden="true">▦</span>
+                <h1 id="page-title">Counter Application</h1>
+            </header>
+
+            <div id="counterValue" class="counter-value zero"
+                 role="status" aria-live="polite">0</div>
+
+            <div class="button-group">
+                <button id="decrementBtn" class="btn btn-danger" type="button">
+                    <span aria-hidden="true">−</span> Decrement
+                </button>
+
+                <button id="incrementBtn" class="btn btn-success" type="button">
+                    <span aria-hidden="true">+</span> Increment
+                </button>
+
+                <button id="resetBtn" class="btn btn-neutral" type="button">
+                    <span aria-hidden="true">↻</span> Reset
+                </button>
+            </div>
+
+            <p class="hint">Use the buttons to change the counter value.</p>
+        </section>
+    </main>
+</body>
+</html>

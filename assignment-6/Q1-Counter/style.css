@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #eaf2ff, #f8faff);
+    color: #172033;
+}
+
+.page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.counter-card {
+    width: min(100%, 720px);
+    padding: 34px;
+    background: #ffffff;
+    border: 1px solid #e5eaf3;
+    border-radius: 22px;
+    box-shadow: 0 16px 40px rgba(31, 57, 96, 0.12);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.heading-icon {
+    color: #2563eb;
+    font-size: 42px;
+    line-height: 1;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(1.6rem, 4vw, 2.25rem);
+    text-align: center;
+}
+
+.counter-value {
+    min-height: 150px;
+    margin-bottom: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 18px;
+    background: #f0f2f6;
+    font-size: clamp(4rem, 12vw, 5.5rem);
+    font-weight: 800;
+    transition: color 180ms ease;
+}
+
+.counter-value.positive {
+    color: #16803c;
+}
+
+.counter-value.negative {
+    color: #d62828;
+}
+
+.counter-value.zero {
+    color: #111111;
+}
+
+.button-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr 0.8fr;
+    gap: 14px;
+}
+
+.btn {
+    min-height: 58px;
+    padding: 12px 16px;
+    border: 0;
+    border-radius: 12px;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 150ms ease, filter 150ms ease;
+}
+
+.btn:hover {
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn:focus-visible {
+    outline: 3px solid #172033;
+    outline-offset: 3px;
+}
+
+.btn span {
+    margin-right: 5px;
+    font-size: 1.3rem;
+}
+
+.btn-danger {
+    background: #d92d20;
+}
+
+.btn-success {
+    background: #198754;
+}
+
+.btn-neutral {
+    background: #626b78;
+}
+
+.hint {
+    margin: 22px 0 0;
+    color: #687386;
+    text-align: center;
+    font-size: 0.92rem;
+}
+
+@media (max-width: 560px) {
+    .counter-card {
+        padding: 24px 18px;
+    }
+
+    .button-group {
+        grid-template-columns: 1fr;
+    }
+
+    .btn {
+        min-height: 52px;
+    }
+
+    .card-header {
+        gap: 10px;
+    }
+
+    .heading-icon {
+        font-size: 34px;
+    }
+}
